@@ -1,0 +1,35 @@
+cd ~/kloud-kart-sql-lab/kloud-kart-sql-lab
+
+cat > .gitignore <<'EOF'
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.python-version
+
+# Database backups and dumps
+*.dump
+*.backup
+*.bak
+
+# Raw datasets
+data/
+*.csv
+
+# PostgreSQL temporary files
+*.log
+
+# Windows metadata
+*:Zone.Identifier
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+EOF

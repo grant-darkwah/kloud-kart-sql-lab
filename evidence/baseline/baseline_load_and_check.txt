@@ -1,0 +1,28 @@
+KLOUD KART — BASELINE LOAD AND CHECK
+
+Database: kloudkart_practice
+
+Dataset:
+Categories:       94
+Products:       4,023
+Customers:     40,420
+Orders:       159,384
+Order items:  336,559
+Inventory log:282,352
+
+Total rows:   822,832
+
+Fresh load time: 4.285 seconds
+Integrity check: 0.335 seconds
+
+Combined cycle: 4.620 seconds
+
+Integrity findings:
+Orphan order items:       692
+Orphan orders:            210
+Orphan inventory logs:    120
+Negative stock:            14
+Negative prices:            0
+Orphan product categories:  0
+Orphan order-item products: 0
+Nonpositive quantities:     0
